@@ -1,0 +1,21 @@
+{
+    "test-index": {
+        "embeddingModel": {
+            "url": "https://koreopenai.openai.azure.com/openai/deployments/KoreAdaTextEmbedding002/embeddings?api-version=2023-03-15-preview",
+            "apiKey": "d0f6560007a9435d9111cc497c7d5c11",
+            "modelName": "text-embedding-ada-002",
+            "maxTokens": 5000
+        },
+        "llmModel": {
+            "url": "https://api.openai.com/v1/chat/completions",
+            "modelName": "gpt-3.5-turbo",
+            "maxTokens": 2048,
+            "apiKey":"dial-yl4cgv2e0t1gy6rbcqn3976h7sg"
+        },
+        "pineconeConfig": {
+            "apiKey": "pcsk_3esnbk_Eyy9gAKPbUBXk46xTHLGX9XGZG8SyC1bGezCz5iAR67vtkkF91QwkdKhs3a2p79",
+            "env": "us-east-1",
+            "index": "test-index"
+        }
+    }
+}
